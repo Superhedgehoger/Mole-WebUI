@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+*.log
+*.pid
+.env
+.env.local
+client/.env.local
+client_old_backup/
+scratch/*.log
