@@ -2,6 +2,13 @@
 
 Mole WebUI 是专为 macOS 打造的一站式图形化系统运维管理控制台。它结合了底层由 Go 编写的高速文件扫描引擎与现代轻量级单页图形界面。
 
+
+## 界面预览
+
+Mole WebUI 为 [tw93/Mole](https://github.com/tw93/Mole) 提供非官方的 macOS 图形界面；下图为清理控制台，截图时未执行扫描或清理。
+
+![Mole WebUI 清理控制台](docs/images/console.png)
+
 ---
 
 ## ⚡ 快速启动（推荐）
